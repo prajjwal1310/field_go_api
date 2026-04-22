@@ -1,0 +1,8 @@
+import 'package:field_go_api/framework/dependency_injection/injectors.config.dart';
+import 'package:get_it/get_it.dart';
+import 'package:injectable/injectable.dart';
+
+final GetIt getIt = GetIt.instance;
+
+@InjectableInit()
+Future<void> configureDependencies() async => getIt.init();

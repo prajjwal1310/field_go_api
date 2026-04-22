@@ -1,0 +1,9 @@
+<svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Circular Background -->
+    <circle cx="14.5" cy="14.5" r="14.1573" fill="#464850"/>
+
+    <!-- Arrow Icon Centered -->
+    <g transform="translate(11, 11)">
+        <path d="M6.34438 0H2.8837V0.576779H5.93659L0.012207 6.50117L0.41999 6.90895L6.34438 0.984562V4.03745H6.92116V0.576779C6.92116 0.258685 6.66247 0 6.34438 0Z" fill="white"/>
+    </g>
+</svg>

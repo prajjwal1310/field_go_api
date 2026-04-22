@@ -1,0 +1,64 @@
+{
+  "web": [
+    {
+      "tripname": "Test Upcoming Trip 1",
+      "mallname": "Test Mall 1",
+      "date": "27 Mar",
+      "day": "Tues"
+    },
+    {
+      "tripname": "Test Upcoming Trip 2",
+      "mallname": "Test Mall 2",
+      "date": "05 Apr",
+      "day": "Sun"
+    },
+    {
+      "tripname": "Test Upcoming Trip 3",
+      "mallname": "Test Mall 3",
+      "date": "15 Apr",
+      "day": "Wed"
+    },
+    {
+      "tripname": "Test Upcoming Trip 4",
+      "mallname": "Test Mall 4",
+      "date": "25 Apr",
+      "day": "Sat"
+    },
+    {
+      "tripname": "Test Upcoming Trip 5",
+      "mallname": "Test Mall 5",
+      "date": "05 May",
+      "day": "Tues"
+    },
+    {
+      "tripname": "Test Upcoming Trip 6",
+      "mallname": "Test Mall 6",
+      "date": "15 May",
+      "day": "Fri"
+    },
+    {
+      "tripname": "Test Upcoming Trip 7",
+      "mallname": "Test Mall 7",
+      "date": "25 May",
+      "day": "Mon"
+    },
+    {
+      "tripname": "Test Upcoming Trip 8",
+      "mallname": "Test Mall 8",
+      "date": "05 Jun",
+      "day": "Fri"
+    },
+    {
+      "tripname": "Test Upcoming Trip 9",
+      "mallname": "Test Mall 9",
+      "date": "15 Jun",
+      "day": "Mon"
+    },
+    {
+      "tripname": "Test Upcoming Trip 10",
+      "mallname": "Test Mall 10",
+      "date": "25 Jun",
+      "day": "Thurs"
+    }
+  ]
+}

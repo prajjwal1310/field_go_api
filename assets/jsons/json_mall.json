@@ -1,0 +1,64 @@
+{
+  "malls": [
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": false
+    },
+    {
+      "name": "super-mall-yash",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "fashion factory",
+      "address ": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": false
+    },
+    {
+      "name": "A Mall",
+      "address ": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": false
+    },
+    {
+      "name": "B Mall",
+      "address ": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    },
+    {
+      "name": "Test - Palladiuum Mall",
+      "address": "Kody Technolab Ltd. (GIFT City), Zone-1, Gujarat International\nFinance Tec-City, Gandhinagar, Gujarat, India New Delhi Delhi",
+      "status": true
+    }
+  ]
+}

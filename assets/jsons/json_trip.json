@@ -1,0 +1,54 @@
+{
+  "trip": [
+    {
+      "trip_name": "Demo Test Trip",
+      "mall_name": "Palladium mall",
+      "trip_type": "Individual",
+      "trip_status": "Scheduled",
+      "mall_location_url": "https://www.mappls.com/oif4vr",
+      "field_agent_name": "Deepak Sharma",
+      "from_date": "1773880062",
+      "to_date": "1773966462"
+    },
+    {
+      "trip_name": "Robot issue solving",
+      "mall_name": "Palladium mall",
+      "trip_type": "Individual",
+      "trip_status": "canceled",
+      "mall_location_url": "https://www.mappls.com/oif4vr",
+      "field_agent_name": "Siddharth Nikte",
+      "from_date": "1773880062",
+      "to_date": "1773966462"
+    },
+    {
+      "trip_name": "Demo Test Trip",
+      "mall_name": "Palladium mall",
+      "trip_type": "Individual",
+      "trip_status": "Scheduled",
+      "mall_location_url": "https://www.mappls.com/oif4vr",
+      "field_agent_name": "Deepak Sharma",
+      "from_date": "1773880062",
+      "to_date": "1773966462"
+    },
+    {
+      "trip_name": "Robot issue solving",
+      "mall_name": "Palladium mall",
+      "trip_type": "Individual",
+      "trip_status": "canceled",
+      "mall_location_url": "https://www.mappls.com/oif4vr",
+      "field_agent_name": "Siddharth Nikte",
+      "from_date": "1773880062",
+      "to_date": "1773966462"
+    },
+    {
+      "trip_name": "Demo Test Trip",
+      "mall_name": "Palladium mall",
+      "trip_type": "Individual",
+      "trip_status": "Scheduled",
+      "mall_location_url": "https://www.mappls.com/oif4vr",
+      "field_agent_name": "Deepak Sharma",
+      "from_date": "1773880062",
+      "to_date": "1773966462"
+    }
+  ]
+}

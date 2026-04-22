@@ -1,0 +1,14 @@
+<svg width="124" height="256" viewBox="0 0 124 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="66.686" width="2.58273" height="95.5609" fill="#E2E2E2"/>
+<path d="M65.3948 100.727H70.5602V95.4578C70.5602 94.8017 70.0283 94.2697 69.3722 94.2697H66.5828C65.9267 94.2697 65.3948 94.8017 65.3948 95.4578V100.727Z" fill="#757575"/>
+<ellipse cx="67.9773" cy="128.489" rx="36.1582" ry="4.51977" fill="#E2E2E2"/>
+<path d="M0 255.999L49.5367 128.723H85.3333L123.661 255.999H0Z" fill="url(#paint0_linear_729_4047)"/>
+<path d="M67.3319 135.592C78.7046 135.59 88.5894 130.247 91.2222 122.678L43.4417 122.678C46.0744 130.248 55.9582 135.59 67.3319 135.592Z" fill="#FFD150"/>
+<path d="M67.9109 99.4336C50.7299 99.437 35.7964 111.227 31.8191 127.929H104.003C100.025 111.225 85.0937 99.437 67.9109 99.4336Z" fill="#CBCBCB"/>
+<defs>
+<linearGradient id="paint0_linear_729_4047" x1="61.8305" y1="31.9088" x2="61.8305" y2="255.999" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFCA28"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

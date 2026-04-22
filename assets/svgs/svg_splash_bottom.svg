@@ -1,0 +1,25 @@
+<svg width="323" height="224" viewBox="0 0 323 224" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_856_3714" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="323" height="224">
+<rect width="323" height="224" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_856_3714)">
+<rect x="85" width="105" height="168" fill="#8097F0"/>
+<rect x="162" y="67" width="64" height="157" fill="#313339"/>
+<path d="M208 147.5C208 127.342 224.342 111 244.5 111C264.658 111 281 127.342 281 147.5V224H208V147.5Z" fill="#E6CB0C"/>
+<circle cx="100.5" cy="231.5" r="89.5" fill="#FF8533"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M129.889 200C129.207 204.534 125.487 208 121 208C116.513 208 112.793 204.534 112.112 200L129.889 200Z" fill="#313339"/>
+<circle cx="99.5" cy="193.5" r="4.5" fill="#313339"/>
+<circle cx="139.5" cy="193.5" r="4.5" fill="#313339"/>
+<circle cx="140.5" cy="15.5" r="3.5" fill="white"/>
+<circle cx="170.5" cy="15.5" r="3.5" fill="white"/>
+<circle cx="141.5" cy="15.5" r="1.5" fill="#1B1D21"/>
+<circle cx="170.5" cy="15.5" r="1.5" fill="#313339"/>
+<rect x="153" y="12" width="5" height="21" fill="#1B1D21"/>
+<circle cx="223.5" cy="87.5" r="5.5" fill="white"/>
+<circle cx="225.072" cy="87.4997" r="2.35714" fill="#313339"/>
+<circle cx="245.357" cy="143.357" r="2.35714" fill="#313339"/>
+<circle cx="203.5" cy="87.5" r="5.5" fill="white"/>
+<circle cx="203.072" cy="87.4997" r="2.35714" fill="#313339"/>
+<rect x="250" y="156" width="46" height="4.71" fill="#313339"/>
+</svg>

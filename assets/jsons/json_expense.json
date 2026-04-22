@@ -1,0 +1,24 @@
+{
+  "expense":[
+    {
+      "trip_name": "Demo Test Trip",
+      "expense_date": "1773880062",
+      "status": "Approved"
+    },
+    {
+      "trip_name": "Trip 2",
+      "expense_date": "1769139848",
+      "status": "Pending"
+    },
+    {
+      "trip_name": "Trip 3",
+      "expense_date": "1773880062",
+      "status": "Pending"
+    },
+    {
+      "trip_name": "Testing Trip",
+      "expense_date": "1773978248",
+      "status": "Approved"
+    }
+  ]
+}

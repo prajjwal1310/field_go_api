@@ -1,0 +1,260 @@
+{
+  "agent": [
+    {
+      "name": "Kavya Tiwari",
+      "number": "9876543210",
+      "email": "kavya1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Software Engineer, Software Testing"
+    },
+    {
+      "name": "Arjun Mehta",
+      "number": "9876543211",
+      "email": "arjun1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "Backend Developer"
+    },
+    {
+      "name": "Priya Sharma",
+      "number": "9876543212",
+      "email": "priya1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Frontend Developer"
+    },
+    {
+      "name": "Rohan Patel",
+      "number": "9876543213",
+      "email": "rohan1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Mobile App Developer"
+    },
+    {
+      "name": "Sneha Verma",
+      "number": "9876543214",
+      "email": "sneha1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "QA Engineer"
+    },
+    {
+      "name": "Vikram Singh",
+      "number": "9876543215",
+      "email": "vikram1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "DevOps Engineer"
+    },
+    {
+      "name": "Ananya Gupta",
+      "number": "9876543216",
+      "email": "ananya1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "UI/UX Designer"
+    },
+    {
+      "name": "Karan Joshi",
+      "number": "9876543217",
+      "email": "karan1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Database Administrator"
+    },
+    {
+      "name": "Meera Nair",
+      "number": "9876543218",
+      "email": "meera1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Cloud Engineer"
+    },
+    {
+      "name": "Siddharth Rao",
+      "number": "9876543219",
+      "email": "siddharth1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "Security Analyst"
+    },
+    {
+      "name": "Neha Kapoor",
+      "number": "9876543220",
+      "email": "neha1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Business Analyst"
+    },
+    {
+      "name": "Amit Desai",
+      "number": "9876543221",
+      "email": "amit1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Project Manager"
+    },
+    {
+      "name": "Ritika Malhotra",
+      "number": "9876543222",
+      "email": "ritika1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Software Tester"
+    },
+    {
+      "name": "Manish Kumar",
+      "number": "9876543223",
+      "email": "manish1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "System Architect"
+    },
+    {
+      "name": "Divya Reddy",
+      "number": "9876543224",
+      "email": "divya1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Data Scientist"
+    },
+    {
+      "name": "Rahul Jain",
+      "number": "9876543225",
+      "email": "rahul1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "AI Engineer"
+    },
+    {
+      "name": "Pooja Iyer",
+      "number": "9876543226",
+      "email": "pooja1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Automation Tester"
+    },
+    {
+      "name": "Nikhil Bhat",
+      "number": "9876543227",
+      "email": "nikhil1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "Network Engineer"
+    },
+    {
+      "name": "Shreya Das",
+      "number": "9876543228",
+      "email": "shreya1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Product Designer"
+    },
+    {
+      "name": "Aditya Roy",
+      "number": "9876543229",
+      "email": "aditya1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Software Engineer"
+    },
+    {
+      "name": "Tanvi Kulkarni",
+      "number": "9876543230",
+      "email": "tanvi1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Business Intelligence Analyst"
+    },
+    {
+      "name": "Varun Saxena",
+      "number": "9876543231",
+      "email": "varun1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "IT Support Specialist"
+    },
+    {
+      "name": "Ishita Ghosh",
+      "number": "9876543232",
+      "email": "ishita1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Software Engineer"
+    },
+    {
+      "name": "Deepak Yadav",
+      "number": "9876543233",
+      "email": "deepak1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Cloud Architect"
+    },
+    {
+      "name": "Rhea Fernandes",
+      "number": "9876543234",
+      "email": "rhea1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "UI Developer"
+    },
+    {
+      "name": "Saurabh Mishra",
+      "number": "9876543235",
+      "email": "saurabh1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "IT Auditor"
+    },
+    {
+      "name": "Ayesha Khan",
+      "number": "9876543236",
+      "email": "ayesha1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Software Engineer"
+    },
+    {
+      "name": "Harsh Vardhan",
+      "number": "9876543237",
+      "email": "harsh1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Machine Learning Engineer"
+    },
+    {
+      "name": "Simran Kaur",
+      "number": "9876543238",
+      "email": "simran1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "QA Analyst"
+    },
+    {
+      "name": "Rajeev Menon",
+      "number": "9876543239",
+      "email": "rajeev1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "deactive",
+      "speciality": "ERP Consultant"
+    },
+    {
+      "name": "Bhavna Joshi",
+      "number": "9876543240",
+      "email": "bhavna1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "Software Engineer"
+    },
+    {
+      "name": "Akash Tripathi",
+      "number": "9876543241",
+      "email": "akash1@mailinator.com",
+      "employee-type": "Kody Employee",
+      "status": "active",
+      "speciality": "QA Analyst"
+    }
+  ]
+}
